@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Bloom</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') no-repeat center center fixed;
+      background-size: cover;
+      color: #444;
+    }
+    header {
+      background: rgba(255, 255, 255, 0.8);
+      text-align: center;
+      padding: 40px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      color: #6b4226;
+      font-family: 'Georgia', serif;
+    }
+    header p {
+      font-size: 1.1em;
+      margin-top: 10px;
+      font-style: italic;
+      color: #7d5a50;
+    }
+    nav {
+      background: #f7e7dc;
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      color: #6b4226;
+      text-decoration: none;
+      margin: 0 20px;
+      font-size: 1.1em;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #d47b5c;
+    }
+    .menu {
+      background: rgba(255, 255, 255, 0.9);
+      margin: 40px auto;
+      padding: 30px;
+      max-width: 900px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+    .menu h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 2em;
+      color: #6b4226;
+      border-bottom: 2px solid #f5d7b2;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .menu-card {
+      background: #fff7f0;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      transition: transform 0.3s;
+    }
+    .menu-card:hover {
+      transform: translateY(-5px);
+    }
+    .menu-card h3 {
+      margin: 0;
+      font-size: 1.3em;
+      color: #6b4226;
+    }
+    .menu-card p {
+      margin: 8px 0 0;
+      font-size: 1.1em;
+      color: #d47b5c;
+      font-weight: bold;
+    }
+    footer {
+      background: #f7e7dc;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #6b4226;
+      margin-top: 40px;
+      border-top: 2px solid #e3c5b3;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>☕ Coffee Bloom</h1>
+    <p>Where every sip feels like home</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Menu</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <h3>Espresso</h3>
+        <p>₹120</p>
+      </div>
+      <div class="menu-card">
+        <h3>Cappuccino</h3>
+        <p>₹150</p>
+      </div>
+      <div class="menu-card">
+        <h3>Latte</h3>
+        <p>₹170</p>
+      </div>
+      <div class="menu-card">
+        <h3>Mocha</h3>
+        <p>₹180</p>
+      </div>
+      <div class="menu-card">
+        <h3>Cold Brew</h3>
+        <p>₹200</p>
+      </div>
+      <div class="menu-card">
+        <h3>Chocolate Brownie</h3>
+        <p>₹90</p>
+      </div>
+      <div class="menu-card">
+        <h3>Cheesecake Slice</h3>
+        <p>₹150</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Coffee Bloom | Brewed with love 🌸
+  </footer>
+
+</body>
+</html>
